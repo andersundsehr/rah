@@ -47,7 +47,6 @@ final readonly class HeadersFileService
         $currentHeaders = [];
         $hasHeaderForCurrentRule = false;
         foreach ($lines as $i => $line) {
-            assert(is_string($line));
             $lineNumber = $i + 1;
             $trimmedLine = trim($line);
             if ($trimmedLine === '' || str_starts_with($trimmedLine, '#')) {
